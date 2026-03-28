@@ -16,7 +16,7 @@ The analysis focuses on how variables such as rating, number of reviews, number 
 
 ---
 
-## 🛠 Tools & Technologies
+## Tools & Technologies
 
 * **SQL** – Data cleaning, transformation, and analysis
 * **Power BI** – Data visualization and dashboard creation
